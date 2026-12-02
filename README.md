@@ -209,6 +209,11 @@ The following custom models are currently included in the resource pack.
 * **dadmannwalking:** 800-899
   *  `700`: Christmas Ticket `(Iron Nugget)`
 
+* **Freebiy:** 900-999
+  *  `900`: Red Gift `(Iron Nugget)`
+  *  `901`: Blue Gift `(Iron Nugget)`
+  *  `902`: White Gift `(Iron Nugget)`
+
 ### Custom Paintings
 
 The following custom paintings are currently included in the resource pack.
