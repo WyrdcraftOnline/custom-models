@@ -69,6 +69,27 @@
                     "model": "wyrd_model:item/dadmann/christmas_ticket"
                 },
                 "threshold": 800
+            },
+            {
+                "model": {
+                    "type": "model",
+                    "model": "wyrd_model:item/freebiy/red_gift"
+                },
+                "threshold": 900
+            },
+            {
+                "model": {
+                    "type": "model",
+                    "model": "wyrd_model:item/freebiy/blue_gift"
+                },
+                "threshold": 901
+            },
+            {
+                "model": {
+                    "type": "model",
+                    "model": "wyrd_model:item/freebiy/white_gift"
+                },
+                "threshold": 902
             }
         ]
     }
