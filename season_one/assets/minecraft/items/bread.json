@@ -13,6 +13,13 @@
           "model": "wyrd_model:item/noodls/mushsandwich/mushsandwich"
         },
         "threshold": 300
+ },
+      {
+        "model": {
+          "type": "model",
+          "model": "wyrd_model:item/james/gingerbread_man"
+        },
+        "threshold": 233
       }
     ]
   }
