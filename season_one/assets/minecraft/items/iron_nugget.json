@@ -90,6 +90,125 @@
                     "model": "wyrd_model:item/freebiy/white_gift"
                 },
                 "threshold": 902
+            },
+            {
+                "model": {
+                    "type": "model",
+                    "model": "wyrd_model:item/ryu/wreathetraditionally"
+                },
+                "threshold": 510
+            },
+            {
+                "model": {
+                    "type": "model",
+                    "model": "wyrd_model:item/ryu/wreathefrosted"
+                },
+                "threshold": 511
+            },
+            {
+                "model": {
+                    "type": "model",
+                    "model": "wyrd_model:item/james/gift/gift_aj"
+                },
+                "threshold": 234
+            },
+            {
+                "model": {
+                    "type": "model",
+                    "model": "wyrd_model:item/james/gift/gift_blais"
+                },
+                "threshold": 235
+            },
+            {
+                "model": {
+                    "type": "model",
+                    "model": "wyrd_model:item/james/gift/gift_cryptic"
+                },
+                "threshold": 236
+            },
+            {
+                "model": {
+                    "type": "model",
+                    "model": "wyrd_model:item/james/gift/gift_cryptic2"
+                },
+                "threshold": 237
+            },
+            {
+                "model": {
+                    "type": "model",
+                    "model": "wyrd_model:item/james/gift/gift_dactel"
+                },
+                "threshold": 238
+            },
+            {
+                "model": {
+                    "type": "model",
+                    "model": "wyrd_model:item/james/gift/gift_dadmann"
+                },
+                "threshold": 239
+            },
+            {
+                "model": {
+                    "type": "model",
+                    "model": "wyrd_model:item/james/gift/gift_freebiy"
+                },
+                "threshold": 240
+            },
+            {
+                "model": {
+                    "type": "model",
+                    "model": "wyrd_model:item/james/gift/gift_james"
+                },
+                "threshold": 241
+            },
+            {
+                "model": {
+                    "type": "model",
+                    "model": "wyrd_model:item/james/gift/gift_lewis"
+                },
+                "threshold": 242
+            },
+            {
+                "model": {
+                    "type": "model",
+                    "model": "wyrd_model:item/james/gift/gift_noodls"
+                },
+                "threshold": 243
+            },
+            {
+                "model": {
+                    "type": "model",
+                    "model": "wyrd_model:item/james/gift/gift_pixels"
+                },
+                "threshold": 244
+            },
+            {
+                "model": {
+                    "type": "model",
+                    "model": "wyrd_model:item/james/gift/gift_red"
+                },
+                "threshold": 245
+            },
+            {
+                "model": {
+                    "type": "model",
+                    "model": "wyrd_model:item/james/gift/gift_ryu"
+                },
+                "threshold": 246
+            },
+            {
+                "model": {
+                    "type": "model",
+                    "model": "wyrd_model:item/james/gift/gift_sho"
+                },
+                "threshold": 247
+            },
+            {
+                "model": {
+                    "type": "model",
+                    "model": "wyrd_model:item/james/gift/gift_thatoneguy"
+                },
+                "threshold": 248
             }
         ]
     }

@@ -146,6 +146,20 @@
           "model": "wyrd_model:item/james/creeper"
         },
         "threshold": 224
+      },
+      {
+        "model": {
+          "type": "model",
+          "model": "wyrd_model:item/james/tony_tony_chopper"
+        },
+        "threshold": 230
+      },
+      {
+        "model": {
+          "type": "model",
+          "model": "wyrd_model:item/james/question_candycane"
+        },
+        "threshold": 231
       }
     ]
   }

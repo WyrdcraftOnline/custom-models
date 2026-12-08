@@ -69,6 +69,20 @@
           "model": "wyrd_model:item/ryu/cornbread"
         },
         "threshold": 507
+ },
+      {
+        "model": {
+          "type": "model",
+          "model": "wyrd_model:item/ryu/cinnamon_roll"
+        },
+        "threshold": 508
+ },
+      {
+        "model": {
+          "type": "model",
+          "model": "wyrd_model:item/james/candy_cane"
+        },
+        "threshold": 232
       }
     ]
   }

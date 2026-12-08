@@ -182,7 +182,11 @@ The following custom models are currently included in the resource pack.
   *  `224`: Creeper `(carved pumpkin)`
   *  `225`: Light Gem `(Iron Nugget)`
   *  `226`: Cursed Gem `(Iron Nugget)`
-  *  `229`: Diamond Miner Helmet `(Golden Carrot)`
+  *  `230`: Tony Tony Chopper Hat `(carved pumpkin)`
+  *  `231`: Question Candy Cane `(carved pumpkin)`
+  *  `232`: Candy Cane `(Golden Carrot)`
+  *  `233`: Gingerbread Man `(Bread)`
+  *  `234-248`: Wyrd Gift Alphabetical `(Iron Nuggets)`
 
 * **Noodls:** 300-399
   *  `300`: Mushsandwich `(bread)`
@@ -197,7 +201,13 @@ The following custom models are currently included in the resource pack.
   *  `503`: Resin Scythe `(Iron Nugget)`
   *  `504`: Creaking Statue 1 `(Iron Nugget)`
   *  `505`: Ivory Tower/Totem `(Iron Nugget)`
-  *  `506`: Ivory Tower/Totem `(Netherite Sword)`
+  *  `506`: Resin Scythe `(Netherite Sword)`
+  *  `507`: CornBread `(Golden Carrot)`
+  *  `508`: Cinnamon Rolls `(Golden Carrot)``
+  *  `509`: Hot Coco `(Honey Bottle)`
+  *  `510`: Traditional Wreathe `(Iron Nugget)`
+  *  `511`: Frosted Wreathe `(Iron Nugget)`
+  *  `512`: Christmas Cheesecake `(Pumpkin Pie)`
 
 * **Jamesisnotaduck:** 600-699
   *  `600`: Pink Sweet `(Dried Kelp)`
@@ -250,6 +260,16 @@ The following armor stand skins are currently included in the resource pack.
 * `Tiller`: Cryptics Friend
 * `Sierra`: Cryptics Friend
 * `Baso`: Cryptics Friend
+* `dadmann_xmas`: Xmas Guess Who
+* `thatoneguy_xmas`: Xmas Guess Who
+* `james_xmas`: Xmas Guess Who
+* `themeanone`: Xmas Guess Who
+* `pixels_xmas`: Xmas Guess Who
+* `freebiy_xmas1`: Xmas Guess Who
+* `freebiy_xmas2`: Xmas Guess Who
+* `apple_xmas`: Xmas Guess Who
+* `ryu_xmas`: Xmas Guess Who
+
 
 ### Custom Entity Models
 
