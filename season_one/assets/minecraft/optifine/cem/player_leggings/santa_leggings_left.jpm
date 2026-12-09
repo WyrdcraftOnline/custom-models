@@ -1,0 +1,57 @@
+{
+    "credit": "Made with Blockbench",
+    "texture": "optifine/cem/textures/dadmann/santa_leggings.png",
+    "textureSize": [
+        64,
+        64
+    ],
+    "id": "santa_leggings_left",
+    "invertAxis": "xy",
+    "translate": [
+        -0.9,
+        0,
+        -1
+    ],
+    "boxes": [
+        {
+            "coordinates": [-3, 2.75, 3, 4, 9.25, 0],
+            "uvNorth": [24, 15, 28, 24],
+            "uvEast": [24, 15, 24, 24],
+            "uvSouth": [28, 15, 32, 24],
+            "uvWest": [28, 15, 28, 24],
+            "uvUp": [28, 12, 24, 12],
+            "uvDown": [32, 12, 28, 12],
+            "sizeAdd": 0.375
+        },
+        {
+            "coordinates": [-3, 2.75, -1, 4, 9.25, 0],
+            "uvNorth": [24, 3, 28, 12],
+            "uvEast": [24, 3, 24, 12],
+            "uvSouth": [28, 3, 32, 12],
+            "uvWest": [28, 3, 28, 12],
+            "uvUp": [28, 0, 24, 0],
+            "uvDown": [32, 0, 28, 0],
+            "sizeAdd": 0.375
+        },
+        {
+            "coordinates": [-3, 2.75, -1, 0, 9.25, 4],
+            "uvNorth": [4, 7, 4, 16],
+            "uvEast": [0, 7, 4, 16],
+            "uvSouth": [8, 7, 8, 16],
+            "uvWest": [4, 7, 8, 16],
+            "uvUp": [4, 4, 4, 0],
+            "uvDown": [4, 0, 4, 4],
+            "sizeAdd": 0.375
+        },
+        {
+            "coordinates": [1, 2.75, -1, 0, 9.25, 4],
+            "uvNorth": [20, 7, 20, 16],
+            "uvEast": [16, 7, 20, 16],
+            "uvSouth": [24, 7, 24, 16],
+            "uvWest": [20, 7, 24, 16],
+            "uvUp": [20, 4, 20, 0],
+            "uvDown": [20, 0, 20, 4],
+            "sizeAdd": 0.375
+        }
+    ]
+}

@@ -1,5 +1,5 @@
 {
-	"texture": "optifine/cem/textures/dadmann/boot.png",
+	"texture": "optifine/cem/textures/dadmann/santa_boot.png",
 	"id": "santa_boots_right",
 	"invertAxis": "xy",
 	"translate": [0, 0, 0],
