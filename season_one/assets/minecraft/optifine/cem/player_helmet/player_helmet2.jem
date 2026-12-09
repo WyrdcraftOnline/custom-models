@@ -1,0 +1,37 @@
+{
+    "texture": "optifine/cem/textures/sho/blank.png",
+    "textureSize": [
+        64,
+        32
+    ],
+    "models": [
+        {
+            "part": "head",
+            "id": "head",
+            "invertAxis": "xy",
+            "attach": false,
+            "translate": [
+                0,
+                -24,
+                0
+            ],
+            "submodels": [
+                {
+                    "id": "santa_hat",
+                    "model": "santa_hat.jpm"
+                }
+            ]
+        },
+        {
+            "part": "headwear",
+            "id": "headwear",
+            "invertAxis": "xy",
+            "attach": false,
+            "translate": [
+                0,
+                -24,
+                0
+            ]
+        }
+    ]
+}
