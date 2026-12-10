@@ -41,7 +41,7 @@
             "submodels": [
                 {
                     "id": "santa_right_sleeve",
-                    "model": "optifine/cem/player_chestplate/santa_right_sleeve.jpm"
+                    "model": "santa_right_sleeve.jpm"
                 }
             ]
         },
@@ -58,7 +58,7 @@
             "submodels": [
                 {
                     "id": "santa_coat_body",
-                    "model": "optifine/cem/player_chestplate/santa_coat_body.jpm"
+                    "model": "santa_coat_body.jpm"
                 }
             ],
             "boxes": [
@@ -131,7 +131,7 @@
             "submodels": [
                 {
                     "id": "santa_left_sleeve",
-                    "model": "optifine/cem/player_chestplate/santa_left_sleeve.jpm"
+                    "model": "santa_left_sleeve.jpm"
                 }
             ]
         },

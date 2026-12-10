@@ -30,7 +30,7 @@
             "submodels": [
                 {
                     "id": "santa_leggings_right",
-                    "model": "optifine/cem/player_leggings/santa_leggings_right.jpm"
+                    "model": "santa_leggings_right.jpm"
                 }
             ]
         },
@@ -75,7 +75,7 @@
             "submodels": [
                 {
                     "id": "santa_leggings_belt",
-                    "model": "optifine/cem/player_leggings/santa_leggings.jpm"
+                    "model": "santa_leggings.jpm"
                 }
             ]
         },
@@ -125,7 +125,7 @@
             "submodels": [
                 {
                     "id": "santa_leggings_left",
-                    "model": "optifine/cem/player_leggings/santa_leggings_left.jpm"
+                    "model": "santa_leggings_left.jpm"
                 }
             ],
             "boxes": [

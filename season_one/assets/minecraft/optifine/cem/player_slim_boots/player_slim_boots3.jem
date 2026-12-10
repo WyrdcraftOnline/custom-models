@@ -19,7 +19,7 @@
                         0,
                         0
                     ],
-                    "model": "optifine/cem/player_boots/santa_boots_right.jpm"
+                    "model": "santa_boots_right.jpm"
                 }
             ],
             "boxes": [
@@ -114,7 +114,7 @@
                         0,
                         0
                     ],
-                    "model": "optifine/cem/player_boots/santa_boots_left.jpm"
+                    "model": "santa_boots_left.jpm"
                 }
             ],
             "boxes": [

@@ -109,7 +109,7 @@
             "submodels": [
                 {
                     "id": "santa_hat",
-                    "model": "optifine/cem/player_helmet/santa_hat.jpm"
+                    "model": "santa_hat.jpm"
                 }
             ]
         },
