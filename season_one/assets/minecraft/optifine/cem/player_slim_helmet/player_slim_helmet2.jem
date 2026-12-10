@@ -1,0 +1,176 @@
+{
+    "models": [
+        {
+            "part": "right_leg",
+            "id": "right_leg",
+            "attach": false,
+            "invertAxis": "xy",
+            "translate": [
+                -1.9,
+                -12.0,
+                0.0
+            ],
+            "textureSize": [
+                64,
+                32
+            ],
+            "submodels": [
+                {
+                    "id": "right_pants_export_copy",
+                    "invertAxis": "xy",
+                    "translate": [
+                        1.9,
+                        12.0,
+                        0.0
+                    ],
+                    "rotate": [
+                        -0.0,
+                        -0.0,
+                        0.0
+                    ]
+                }
+            ]
+        },
+        {
+            "part": "right_arm",
+            "id": "right_arm",
+            "attach": false,
+            "invertAxis": "xy",
+            "translate": [
+                -5.0,
+                -22.0,
+                0.0
+            ],
+            "submodels": [
+                {
+                    "id": "right_sleeve_export_copy",
+                    "invertAxis": "xy",
+                    "translate": [
+                        5.0,
+                        22.0,
+                        0.0
+                    ],
+                    "rotate": [
+                        -0.0,
+                        -0.0,
+                        0.0
+                    ]
+                }
+            ]
+        },
+        {
+            "part": "body",
+            "id": "body",
+            "attach": false,
+            "invertAxis": "xy",
+            "translate": [
+                0.0,
+                -24.0,
+                0.0
+            ],
+            "submodels": [
+                {
+                    "id": "jacket_export_copy",
+                    "invertAxis": "xy",
+                    "translate": [
+                        -0.0,
+                        24.0,
+                        0.0
+                    ],
+                    "rotate": [
+                        -0.0,
+                        -0.0,
+                        0.0
+                    ]
+                }
+            ]
+        },
+        {
+            "part": "headwear",
+            "id": "headwear",
+            "invertAxis": "xy",
+            "attach": false,
+            "translate": [
+                0.0,
+                -24.0,
+                0.0
+            ]
+        },
+        {
+            "part": "head",
+            "id": "head",
+            "invertAxis": "xy",
+            "attach": false,
+            "translate": [
+                0.0,
+                -24.0,
+                0.0
+            ],
+            "submodels": [
+                {
+                    "id": "santa_hat",
+                    "model": "optifine/cem/player_helmet/santa_hat.jpm"
+                }
+            ]
+        },
+        {
+            "part": "left_arm",
+            "id": "left_arm",
+            "attach": false,
+            "invertAxis": "xy",
+            "translate": [
+                5.0,
+                -22.0,
+                0.0
+            ],
+            "submodels": [
+                {
+                    "id": "left_sleeve_export_copy",
+                    "invertAxis": "xy",
+                    "translate": [
+                        -5.0,
+                        22.0,
+                        0.0
+                    ],
+                    "rotate": [
+                        -0.0,
+                        -0.0,
+                        0.0
+                    ]
+                }
+            ]
+        },
+        {
+            "part": "left_leg",
+            "id": "left_leg",
+            "attach": false,
+            "invertAxis": "xy",
+            "translate": [
+                1.9,
+                -12.0,
+                0.0
+            ],
+            "submodels": [
+                {
+                    "id": "left_pants_export_copy",
+                    "invertAxis": "xy",
+                    "translate": [
+                        -1.9,
+                        12.0,
+                        0.0
+                    ],
+                    "rotate": [
+                        -0.0,
+                        -0.0,
+                        0.0
+                    ]
+                }
+            ]
+        }
+    ],
+    "textureSize": [
+        64,
+        32
+    ],
+    "texture": "optifine/cem/textures/sho/blank.png"
+}
