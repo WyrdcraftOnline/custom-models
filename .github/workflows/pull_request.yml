@@ -3,20 +3,27 @@ name: Pull Request Notifications
 on:
   pull_request_target:
     types: [opened, reopened]
-  pull_request_review:
-    types: [submitted]
+
+permissions: {}
 
 jobs:
   notify_pr_open:
-    # Only run this job for pull_request_target events
-    if: github.event_name == 'pull_request_target'
     runs-on: ubuntu-latest
     steps:
       - name: Notify on Discord
         env:
           WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          PR_TITLE: ${{ github.event.pull_request.title }}
+          PR_AUTHOR: ${{ github.event.pull_request.user.login }}
+          PR_URL: ${{ github.event.pull_request.html_url }}
+          DISCORD_ROLE_ID: "1440523825782587414"
         run: |
-          curl -H "Content-Type: application/json" \
-               -X POST \
-               -d "{\"content\": \"<@&1440523825782587414> a PR requires attention: \n${{ github.event.pull_request.title }} by ${{ github.event.pull_request.user.login }}\n${{ github.event.pull_request.html_url }}\"}" \
-               "$WEBHOOK_URL"
+          payload=$(jq -n \
+            --arg role "$DISCORD_ROLE_ID" \
+            --arg title "$PR_TITLE" \
+            --arg author "$PR_AUTHOR" \
+            --arg url "$PR_URL" \
+            '{content: ("<@&" + $role + "> a PR requires attention:\n" + $title + " by " + $author + "\n" + $url),
+              allowed_mentions: {parse: [], roles: [$role]}}')
+          curl --fail --silent --show-error --output /dev/null \
+            --json "$payload" "$WEBHOOK_URL"
