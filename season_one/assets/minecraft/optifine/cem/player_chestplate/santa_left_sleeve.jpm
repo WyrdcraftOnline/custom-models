@@ -1,0 +1,45 @@
+{
+    "id": "santa_left_sleeve",
+    "invertAxis": "xy",
+    "translate": [
+        -6,
+        14.5,
+        -0.5
+    ],
+    "boxes": [
+        {
+            "coordinates": [
+                -2.5,
+                -1.5,
+                -2.5,
+                5,
+                2,
+                6
+            ],
+            "textureOffset": [
+                22,
+                8
+            ]
+        },
+        {
+            "coordinates": [
+                -2,
+                0,
+                -2,
+                4,
+                10,
+                5
+            ],
+            "textureOffset": [
+                18,
+                19
+            ],
+            "sizeAdd": 0.375
+        }
+    ],
+    "texture": "optifine/cem/textures/dadmann/santa_coat.png",
+    "textureSize": [
+        64,
+        64
+    ]
+}

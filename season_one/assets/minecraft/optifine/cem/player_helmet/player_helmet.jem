@@ -1,0 +1,36 @@
+{
+    "textureSize": [
+        64,
+        32
+    ],
+    "models": [
+        {
+            "part": "head",
+            "id": "head",
+            "invertAxis": "xy",
+            "attach": false,
+            "translate": [
+                0,
+                -24,
+                0
+            ],
+            "boxes": [
+                {
+                    "coordinates": [
+                        -4,
+                        24,
+                        -4,
+                        8,
+                        8,
+                        8
+                    ],
+                    "textureOffset": [
+                        0,
+                        0
+                    ],
+                    "sizeAdd": 1.0
+                }
+            ]
+        }
+    ]
+}
