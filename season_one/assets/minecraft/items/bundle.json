@@ -1,0 +1,1137 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "cases": [
+      {
+        "model": {
+          "type": "minecraft:condition",
+          "on_false": {
+            "type": "range_dispatch",
+            "property": "custom_model_data",
+            "entries": [
+              {
+                "threshold": 603,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/red_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/red_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 604,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/green_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/green_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 605,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/blue_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/blue_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 606,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/blais_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/blais_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 607,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/ryu_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/ryu_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 608,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/pixels_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/pixels_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 609,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/lewis_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/lewis_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 610,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/dactel_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/dactel_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 611,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/sho_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/sho_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 612,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/cryptic_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/cryptic_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 613,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/redp_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/redp_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 614,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/dadmann_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/dadmann_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 615,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/freebiy_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/freebiy_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 616,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/aj_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/aj_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 617,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/noodls_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/noodls_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 618,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/thatoneguy_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/thatoneguy_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 619,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/notaduck_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/notaduck_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 620,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/soup_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/soup_stocking"
+                  }
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/bundle"
+            }
+          },
+          "on_true": {
+            "type": "range_dispatch",
+            "property": "custom_model_data",
+            "entries": [
+              {
+                "threshold": 603,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/red_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/red_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 604,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/green_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/green_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 605,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/blue_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/blue_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 606,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/blais_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/blais_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 607,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/ryu_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/ryu_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 608,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/pixels_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/pixels_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 609,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/lewis_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/lewis_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 610,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/dactel_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/dactel_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 611,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/sho_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/sho_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 612,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/cryptic_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/cryptic_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 613,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/redp_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/redp_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 614,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/dadmann_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/dadmann_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 615,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/freebiy_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/freebiy_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 616,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/aj_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/aj_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 617,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/noodls_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/noodls_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 618,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/thatoneguy_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/thatoneguy_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 619,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/notaduck_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/notaduck_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 620,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/soup_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/soup_stocking"
+                  }
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:composite",
+            "models": [
+              {
+                "type": "minecraft:model",
+                "model": "minecraft:item/bundle_open_back"
+              },
+              {
+                "type": "minecraft:bundle/selected_item"
+              },
+              {
+                "type": "minecraft:model",
+                "model": "minecraft:item/bundle_open_front"
+              }
+            ]
+            }
+          },
+          "property": "minecraft:bundle/has_selected_item"
+        },
+        "when": "gui"
+      }
+    ],
+    "fallback": {
+      "type": "range_dispatch",
+      "property": "custom_model_data",
+      "entries": [
+        {
+          "threshold": 603,
+          "model": {
+            "type": "range_dispatch",
+            "property": "minecraft:bundle/fullness",
+            "entries": [
+              {
+                "threshold": 0.0000001,
+                "model": {
+                  "type": "model",
+                  "model": "wyrd_model:item/notaduck/red_stocking"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:model",
+              "model": "wyrd_model:item/notaduck/red_stocking"
+            }
+          }
+        },
+              {
+                "threshold": 604,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/green_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/green_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 605,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/blue_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/blue_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 606,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/blais_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/blais_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 607,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/ryu_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/ryu_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 608,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/pixels_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/pixels_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 609,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/lewis_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/lewis_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 610,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/dactel_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/dactel_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 611,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/sho_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/sho_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 612,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/cryptic_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/cryptic_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 613,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/redp_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/redp_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 614,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/dadmann_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/dadmann_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 615,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/freebiy_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/freebiy_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 616,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/aj_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/aj_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 617,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/noodls_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/noodls_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 618,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/thatoneguy_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/thatoneguy_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 619,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/notaduck_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/notaduck_stocking"
+                  }
+                }
+              },
+              {
+                "threshold": 620,
+                "model": {
+                  "type": "range_dispatch",
+                  "property": "minecraft:bundle/fullness",
+                  "entries": [
+                    {
+                      "threshold": 0.0000001,
+                      "model": {
+                        "type": "model",
+                        "model": "wyrd_model:item/notaduck/soup_stocking"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "wyrd_model:item/notaduck/soup_stocking"
+                  }
+                }
+              }
+      ],
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "minecraft:item/bundle"
+      }
+    },
+    "property": "minecraft:display_context"
+  }
+}
