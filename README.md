@@ -212,6 +212,24 @@ The following custom models are currently included in the resource pack.
 * **Jamesisnotaduck:** 600-699
   *  `600`: Pink Sweet `(Dried Kelp)`
   *  `601`: Purple Sweet `(Dried Kelp)`
+  *  `603`: Red Stocking `(Bundle)`
+  *  `604`: Green Stocking `(Bundle)`
+  *  `605`: Blue Stocking `(Bundle)`
+  *  `606`: Blais' Stocking `(Bundle)`
+  *  `607`: Ryu's Stocking `(Bundle)`
+  *  `608`: Pixels' Stocking `(Bundle)`
+  *  `609`: Lewis' Stocking `(Bundle)`
+  *  `610`: Dactel's Stocking `(Bundle)`
+  *  `611`: Sho's Stocking `(Bundle)`
+  *  `612`: Cryptic's Stocking `(Bundle)`
+  *  `613`: RED's Stocking `(Bundle)`
+  *  `614`: Dadmann's Stocking `(Bundle)`
+  *  `615`: Freebiy's Stocking `(Bundle)`
+  *  `616`: AJ's Stocking `(Bundle)`
+  *  `617`: Noodls' Stocking `(Bundle)`
+  *  `618`: ThatOneGuy's Stocking `(Bundle)`
+  *  `619`: Notaduck's `(Bundle)`
+  *  `620`: Soup's Stocking `(Bundle)`
 
 * **Cryptic:** 700-799
   *  `700`: Cryptic Hat `(Carved Pumpkin)`
