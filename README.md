@@ -287,6 +287,7 @@ The following armor stand skins are currently included in the resource pack.
 * `freebiy_xmas2`: Xmas Guess Who
 * `apple_xmas`: Xmas Guess Who
 * `ryu_xmas`: Xmas Guess Who
+* `ros_xmas`: Xmas Guess Who
 
 
 ### Custom Entity Models
