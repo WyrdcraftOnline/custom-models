@@ -209,6 +209,13 @@
                     "model": "wyrd_model:item/james/gift/gift_thatoneguy"
                 },
                 "threshold": 248
+            },
+            {
+                "model": {
+                    "type": "model",
+                    "model": "wyrd_model:item/james/gift/gift_golden"
+                },
+                "threshold": 249
             }
         ]
     }

@@ -187,6 +187,7 @@ The following custom models are currently included in the resource pack.
   *  `232`: Candy Cane `(Golden Carrot)`
   *  `233`: Gingerbread Man `(Bread)`
   *  `234-248`: Wyrd Gift Alphabetical `(Iron Nuggets)`
+  *  `249`: Golden Gift `(Iron Nuggets)`
 
 * **Noodls:** 300-399
   *  `300`: Mushsandwich `(bread)`
