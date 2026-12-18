@@ -12,6 +12,13 @@
             "type": "minecraft:model",
             "model": "wyrd_model:item/lewis/magnifying_glass_in_hand/magnifying_glass_in_hand"
           }
+        },
+        {
+          "threshold": 701,
+          "model": {
+            "type": "minecraft:model",
+            "model": "wyrd_model:item/cryptic/cryptic_camera_in_hand"
+          }
         }
       ],
       "fallback": {
@@ -28,6 +35,13 @@
           "model": {
             "type": "minecraft:model",
             "model": "wyrd_model:item/lewis/magnifying_glass/magnifying_glass"
+          }
+        },
+        {
+          "threshold": 701,
+          "model": {
+            "type": "minecraft:model",
+            "model": "wyrd_model:item/cryptic/cryptic_camera"
           }
         }
       ],
