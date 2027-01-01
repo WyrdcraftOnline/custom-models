@@ -236,7 +236,8 @@ The following custom models are currently included in the resource pack.
   *  `700`: Cryptic Hat `(Carved Pumpkin)`
 
 * **dadmannwalking:** 800-899
-  *  `700`: Christmas Ticket `(Iron Nugget)`
+  *  `800`: Christmas Ticket `(Iron Nugget)`
+  *  `801`: Wyrd Coin `(Iron Nugget)`
 
 * **Freebiy:** 900-999
   *  `900`: Red Gift `(Iron Nugget)`
